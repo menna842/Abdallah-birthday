@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كل سنة وأنت طيب يا عبدالله 🎉</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-1: #fff5f7;
+      --bg-2: #f3e8ff;
+      --primary: #e11d48;
+      --primary-dark: #be123c;
+      --accent: #7c3aed;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --card: rgba(255, 255, 255, 0.92);
+      --shadow: 0 15px 35px rgba(124, 58, 237, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, var(--bg-1), var(--bg-2));
+      color: var(--text);
+      line-height: 1.85;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+      padding: 32px 0 60px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 45px 24px;
+      background: var(--card);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(8px);
+      margin-bottom: 32px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ffe4e6;
+      color: var(--primary);
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin: 0 auto 24px;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      border: none;
+      padding: 13px 28px;
+      font-family: inherit;
+      font-size: 1.05rem;
+      font-weight: 700;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 20px rgba(225, 29, 72, 0.25);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 24px rgba(225, 29, 72, 0.35);
+    }
+
+    .section {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 30px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 32px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .music-box {
+      max-width: 740px;
+      margin: 0 auto;
+      text-align: center;
+      background: linear-gradient(135deg, #fff1f2, #f5f3ff);
+      border: 1px solid #fbcfe8;
+      border-radius: 20px;
+      padding: 24px 20px;
+    }
+
+    .music-note {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .music-sub {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 18px;
+    }
+
+    .music-status {
+      margin-top: 12px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .lyrics-box {
+      margin-top: 22px;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px dashed #e9d5ff;
+      text-align: center;
+      line-height: 2;
+      font-size: 1.03rem;
+      color: var(--text);
+    }
+
+    .lyrics-title {
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 10px;
+      font-size: 1.12rem;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .time-box {
+      background: linear-gradient(180deg, #fff, #fdf2f8);
+      border: 1px solid #fbcfe8;
+      border-radius: 18px;
+      padding: 18px 10px;
+      text-align: center;
+    }
+
+    .time-box span {
+      display: block;
+      font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .time-box small {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .birthday-live {
+      text-align: center;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+      padding: 14px;
+      display: none;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .photo-card {
+      background: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #f3e8ff;
+      transition: transform 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+    }
+
+    .photo-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      background: #fdf2f8;
+    }
+
+    .photo-caption {
+      padding: 16px 14px;
+      text-align: center;
+      font-weight: 600;
+      color: var(--text);
+      font-size: 1rem;
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .message-box {
+      max-width: 740px;
+      margin: 0 auto;
+      background: linear-gradient(135deg, #fff1f2, #f5f3ff);
+      border-right: 5px solid var(--primary);
+      border-radius: 18px;
+      padding: 26px;
+      font-size: 1.14rem;
+    }
+
+    .message-box p {
+      margin-bottom: 16px;
+    }
+
+    .signature {
+      font-weight: 800;
+      color: var(--primary);
+      margin-top: 12px;
+      font-size: 1.18rem;
+    }
+
+    .secret-note {
+      display: none;
+      margin-top: 18px;
+      padding: 16px;
+      background: #fff;
+      border-radius: 14px;
+      border: 1px dashed var(--accent);
+      color: var(--accent);
+      font-weight: 700;
+      text-align: center;
+      animation: fadeIn 0.4s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .confetti {
+      position: fixed;
+      top: -12px;
+      width: 10px;
+      height: 16px;
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 9999;
+      animation: fall linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(105vh) rotate(720deg);
+        opacity: 0.9;
+      }
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 600px) {
+      .countdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header class="hero">
+      <div class="badge">✨ يوم مميز لأحلى حاجة في عمري ✨</div>
+      <h1>كل سنة وأنت طيب يا <span id="personName">عبدالله</span> 🎂</h1>
+      <p>صفحة صغيرة اتعملت مخصوص علشان نحتفل بيك ونجمع أجمل محطات قصتنا وذكرياتنا الحلوة سوا.</p>
+      <button class="btn" id="celebrateBtn">اضغط للاحتفال 🎉</button>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">أغنية مكتوبة ومعمولة مخصوص علشانك 🎶</h2>
+      <p class="section-sub">من قلبي ليك في يوم ميلادك</p>
+
+      <div class="music-box">
+        <div class="music-note">
+          الأغنية دي أنا مألفاها وعاملاها مخصوص علشانك أنت وبس يا عبدالله ♥️🥹
+        </div>
+        <div class="music-sub">
+          فيها كل إحساسي، شوقي ليك، وذكرياتنا وحلمنا إننا نكون مع بعض في بيتنا قريب ✨
+        </div>
+
+        <audio id="customSong" autoplay loop preload="auto">
+          <source src="https://files.catbox.moe/c0e74j.mp3" type="audio/mpeg">
+        </audio>
+
+        <button class="btn" id="musicBtn">تشغيل الأغنية 🎵</button>
+        <div class="music-status" id="musicStatus">بتحاول تشتغل تلقائياً... ولو متوقفتش هتشتغل مع أول لمسة أو ضغطة على الزرار</div>
+
+        <div class="lyrics-box">
+          <div class="lyrics-title">🎤 كلمات الأغنية: حين تذوب المسافات</div>
+          <p>
+            كل سنة وانت ف عيونى النور والدفا<br>
+            دايما ف بالى وف قلبى لو بينا بلاد<br>
+            عيد ميلادك دا يوم فرحى وعيد الوفا<br>
+            يا حبيبى يا اغلى عندى من كل العباد<br>
+            شوقى ليك بيكبر كل ثانية بتمر<br>
+            شايفة يوم رجوعك دا اجمل هدية ف الحياه
+          </p>
+          <p style="margin-top: 12px;">
+            يا حبيبى بكرة الايام تلمنا ف بيت واحد<br>
+            ويكون فرحنا احلى فرح شافه اى اتنين<br>
+            بحلم باليوم دا اللى فيه نبقى كيان واحد<br>
+            واشوف الضحكة اللى بتنور لى العينين<br>
+            هانت خلاص والمسافة مش هتفرقنا<br>
+            دا حبنا اقوى من الغربة ومن السنين
+          </p>
+          <p style="margin-top: 12px;">
+            فاكرة يوم خطوبتنا والضحكة مالية الوشوش<br>
+            كانت بداية حلم رسمناه سوا ف الخيال<br>
+            وعود كتير ف قلوبنا ابدا مبتتنسوش<br>
+            وانت راجل بكلمتك وتفوت ف الجبال<br>
+            الصبر طال بس الامل جوانا دايما حى<br>
+            وانا مستنياك وببنى لبيتنا احلى حكايات
+          </p>
+          <p style="margin-top: 12px;">
+            كل الوعود اللى بيننا انا حفظاها ف قلبى<br>
+            ومفيش مسافة تقدر تبعدك عن روحى يوم<br>
+            انت حبيبى وامانى وانت كل اللى لى<br>
+            وبدعى ربى يقرب يومنا وتزول الهموم<br>
+            قريب اوى هنرتاح ونبقى دايما مع بعضنا<br>
+            وتكمل حكايتنا اللى مفيش زيها ف الكون
+          </p>
+          <p style="margin-top: 12px;">
+            كل سنة وانت حبيبى وروحى وكل الحياة<br>
+            مستنياك يا عمرى وبحبك لاخر المدى<br>
+            بيتنا قريب اوى هيكون حقيقة مش خيال<br>
+            امان وسلام وراحة بال فوق كل احتمال
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">العد التنازلي ليوم ميلادك ⏳</h2>
+      <p class="section-sub">الموعد: 16 يناير 2027</p>
+
+      <div class="countdown-grid" id="countdownGrid">
+        <div class="time-box">
+          <span id="days">00</span>
+          <small>يوم</small>
+        </div>
+        <div class="time-box">
+          <span id="hours">00</span>
+          <small>ساعة</small>
+        </div>
+        <div class="time-box">
+          <span id="minutes">00</span>
+          <small>دقيقة</small>
+        </div>
+        <div class="time-box">
+          <span id="seconds">00</span>
+          <small>ثانية</small>
+        </div>
+      </div>
+
+      <div class="birthday-live" id="birthdayLive">
+        🎊 النهاردة 16 يناير وعيد ميلادك يا عبدالله! كل سنة وأنت بخير وسعادة دايماً 🎊
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">حكايتنا في صور 📸</h2>
+      <p class="section-sub">أجمل خطواتنا وذكرياتنا مع بعض</p>
+
+      <div class="gallery-grid">
+        <!-- الصورة 1 -->
+        <div class="photo-card">
+          <img src="https://i.ibb.co/Tx3RsqG2/Screenshot-50ef9f5a0f3fc24b6f0ffc8843167fe4.jpg" alt="أول مقابلة بينا">
+          <div class="photo-caption">اول مقابلة بينا فاكر كنا مكسوفين ازاى ♥️🥹</div>
+        </div>
+
+        <!-- الصورة 2 -->
+        <div class="photo-card">
+          <img src="https://i.ibb.co/4gwNdcMS/Snapchat-55859994.jpg" alt="تاني مقابلة والتعرف على ماما">
+          <div class="photo-caption">تاني مقابلة ولما اتعرفت على مامتك وبجد كنا مبسوطين ببعض♥️🥰</div>
+        </div>
+
+        <!-- الصورة 3 -->
+        <div class="photo-card">
+          <img src="https://i.ibb.co/fz3g15kt/Screenshot-6012fa4d4ddec268fc5c7112cbb265e7.jpg" alt="ذكرى خاصة بينا">
+          <div class="photo-caption">عارف الصورة دي مرتبطة بذكرى تحفة بينا محدش غيرنا يعرفه ♥️🥹</div>
+        </div>
+
+        <!-- الصورة 4 -->
+        <div class="photo-card">
+          <img src="https://i.ibb.co/PzZS18Mg/1763741069865.png" alt="أول ظهور مع بعض وسط الناس والصحاب">
+          <div class="photo-caption">اول مرة نظهر مع بعض وسط الناس وصحابك 🥹♥️♥️</div>
+        </div>
+
+        <!-- الصورة 5 -->
+        <div class="photo-card">
+          <img src="https://i.ibb.co/k6vzQ87Z/IMG-20260309-WA0003.jpg" alt="يوم قراية الفاتحة">
+          <div class="photo-caption">واخيراا وبعد معاناة وتعب اعصااب يوم قراية فتحتنا اجمل يوم فى حياتنا♥️♥️♥️</div>
+        </div>
+
+        <!-- الصورة 6 -->
+        <div class="photo-card">
+          <img src="https://i.ibb.co/XxmZBfWF/IMG-20260411-WA0179.jpg" alt="يوم الخطوبة">
+          <div class="photo-caption">واخيرا بقينا قدام الدنيا كلها مع بعض فى خطوبتنا 💍♥️🥰</div>
+        </div>
+
+        <!-- الصورة 7 -->
+        <div class="photo-card">
+          <img src="https://i.ibb.co/T6pF436/IMG-20260411-WA0190.jpg" alt="فرحة الخطوبة">
+          <div class="photo-caption">إيد في إيد وضحكة من القلب في أحلى يوم 💍✨</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">رسالة خاصة لعبدالله 💌</h2>
+      <p class="section-sub">من قلب اللي بتحبك</p>
+
+      <div class="message-box">
+        <p>
+          كل سنه وانت طيب وكل سنة وانت اعظم حد دخل حياتي عارفة انك كان نفسك نقضي عيد ميلادك سوا بس ان شاء الله هعوضهالك اول ماتنزل اجازة 🥹دى حاجة بسيطة كدةة علشان اقولك انك قد اى فارق معايا وقد اى انا بحبك وممتنة لكل حاجه انت بتعملها علشاني عاوزة اقولك شكرا انك مستحمل حاجات كتير اوى وشكرا انك ديما بتسمعني
+        </p>
+        <p>
+          كل العمر وانت معايا وكل العمر وانت جنبي وان شاء الله عيد ميلادك الجاي نكون بنحتفل بيه فى بيتنا سوا ♥️♥️🥰💍
+        </p>
+        <div class="signature">بحبك ي احن واجمل راجل ف حياتي</div>
+
+        <div style="text-align: center; margin-top: 22px;">
+          <button class="btn" id="secretBtn">افتح الرسالة المفاجأة 🎁</button>
+        </div>
+
+        <div class="secret-note" id="secretNote">
+          🌟 ربنا يرجعك بالسلامة وتفرح بأحلى إجازة، ويفرح قلبنا سوا في بيتنا قريب جداً ♥️🥹 🌟
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      صُنع بكل حب ليوم ميلاد عبدالله 🎂♥️
+    </footer>
+  </div>
+
+  <script>
+    const birthdayPerson = "عبدالله";
+    const targetDate = new Date("2027-01-16T00:00:00").getTime();
+
+    document.getElementById("personName").textContent = birthdayPerson;
+
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+    const countdownGrid = document.getElementById("countdownGrid");
+    const birthdayLive = document.getElementById("birthdayLive");
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = targetDate - now;
+
+      if (distance <= 0) {
+        countdownGrid.style.display = "none";
+        birthdayLive.style.display = "block";
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      daysEl.textContent = String(days).padStart(2, "0");
+      hoursEl.textContent = String(hours).padStart(2, "0");
+      minutesEl.textContent = String(minutes).padStart(2, "0");
+      secondsEl.textContent = String(seconds).padStart(2, "0");
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    const customSong = document.getElementById("customSong");
+    const musicBtn = document.getElementById("musicBtn");
+    const musicStatus = document.getElementById("musicStatus");
+    let unlockedByInteraction = false;
+
+    function playSongUI() {
+      musicBtn.textContent = "إيقاف الأغنية ⏸️";
+      musicStatus.textContent = "الأغنية شغالة دلوقتي مخصوص علشان عبدالله ♥️🎶";
+    }
+
+    function attemptAutoplay() {
+      customSong.play().then(() => {
+        unlockedByInteraction = true;
+        playSongUI();
+      }).catch(() => {
+        musicStatus.textContent = "المتصفح ينتظر أول لمسة أو ضغطة لتشغيل الصوت تلقائياً 🎵";
+      });
+    }
+
+    window.addEventListener("load", attemptAutoplay);
+
+    ["click", "touchstart"].forEach((eventName) => {
+      document.addEventListener(eventName, () => {
+        if (!unlockedByInteraction && customSong.paused) {
+          customSong.play().then(() => {
+            unlockedByInteraction = true;
+            playSongUI();
+          }).catch(() => {});
+        }
+      }, { passive: true });
+    });
+
+    musicBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (customSong.paused) {
+        customSong.play().then(() => {
+          unlockedByInteraction = true;
+          playSongUI();
+        }).catch(() => {
+          musicStatus.textContent = "حصلت مشكلة في تشغيل الملف الصوتي، جربي تفتحي الرابط أو ترفعي الصفحة أونلاين";
+        });
+      } else {
+        customSong.pause();
+        unlockedByInteraction = true;
+        musicBtn.textContent = "تشغيل الأغنية 🎵";
+        musicStatus.textContent = "تم إيقاف الأغنية مؤقتاً";
+      }
+    });
+
+    function launchConfetti(count = 70) {
+      const colors = ["#e11d48", "#7c3aed", "#f59e0b", "#10b981", "#3b82f6", "#ec4899"];
+      for (let i = 0; i < count; i++) {
+        const piece = document.createElement("div");
+        piece.classList.add("confetti");
+        piece.style.left = Math.random() * 100 + "vw";
+        piece.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        piece.style.animationDuration = (Math.random() * 2 + 2) + "s";
+        piece.style.width = (Math.random() * 6 + 6) + "px";
+        piece.style.height = (Math.random() * 10 + 8) + "px";
+        document.body.appendChild(piece);
+
+        setTimeout(() => piece.remove(), 4200);
+      }
+    }
+
+    window.addEventListener("load", () => launchConfetti(45));
+
+    document.getElementById("celebrateBtn").addEventListener("click", () => {
+      launchConfetti(90);
+    });
+
+    document.getElementById("secretBtn").addEventListener("click", () => {
+      const note = document.getElementById("secretNote");
+      note.style.display = "block";
+      launchConfetti(60);
+    });
+  </script>
+
+</body>
+</html>
